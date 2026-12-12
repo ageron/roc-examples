@@ -1,5 +1,5 @@
 app [] {
-	roc: "nightly-2026-10-14-38a3029",
+	roc: "nightly-2026-12-12-a6ebb0e",
 }
 
 ### start snippet example
