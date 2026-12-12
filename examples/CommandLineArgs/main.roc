@@ -1,5 +1,5 @@
 app [main!] {
-	roc: "nightly-2026-10-27-de79a0f",
+	roc: "nightly-2026-12-12-a6ebb0e",
 }
 
 # Run with `roc ./examples/CommandLineArgs/main.roc input.txt`
